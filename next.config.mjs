@@ -5,8 +5,6 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: '/klustercortex',
-  assetPrefix: '/klustercortex',
 };
 
 export default nextConfig;
